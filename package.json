@@ -1,0 +1,28 @@
+{
+  "name": "digitalrecipebox-api",
+  "version": "1.0.0",
+   "type": "module",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+    
+  },
+  "repository": {
+    "url": "git+https://github.com/saxenapriti1008-stack/DigitalRecipeBox-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/saxenapriti1008-stack/DigitalRecipeBox-API/issues"
+  },
+  "homepage": "https://github.com/saxenapriti1008-stack/DigitalRecipeBox-API#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
